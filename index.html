@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+<h1>FORM INPUT TYPES</h1>
+<form>
+<p>
+<input type="image" src="image.png" alt="profile" width="48" height="48">
+</p>
+<p>
+<label for="name">Name:</label>
+<input type="text" id="name" placeholder="enter your Name" required>
+<input type="hidden" id="custId" name="custId" value="007">
+</p>
+<p>
+<label for="email">Mail</label>
+<input type="email" id="email" placeholder="enter your email" required><br>
+</p>
+<p>
+<label for="DOB">Date of Birth:</label>
+<input type="date" id="DOB" name="DOB">
+</p>
+<p>
+<label for="password">password:</label>
+<input type="password" id="password" placeholder="enter your password" required><br>
+</p>
+<p>Gender:
+<input type="radio" id="Male" name="Gender" value="Male">
+<label for="Male">Male</label>
+<input type="radio" id="Female" name="Gender" value="Female">
+<label for="Female">Female</label>
+<input type="radio" id="Not interest" name="Gender" value="Not interest">
+<label for="Not interest">Not interest</label>
+</p>
+<p>Type of vehicle you have:<br>
+<input type="checkbox" id="vehicle1" name="vehicle1" value="Bike">
+<label for="vehicle1"> I have a bike</label><br>
+<input type="checkbox" id="vehicle2" name="vehicle2" value="Car">
+<label for="vehicle2"> I have a scooty</label><br>
+<input type="checkbox" id="vehicle3" name="vehicle3" value="Boat">
+<label for="vehicle3"> I have a car</label><br>
+</p>
+<p>
+<label for="vehcolor">Select your vehicle color:</label>
+<input type="color" id="vehcolor" name="vehcolor">
+</p>
+<p>
+<label for="datemax">Enter a date before 1990-01-01:</label>
+<input type="date" id="datemax" name="datemax" max="1990-01-01"><br><br>
+<label for="datemin">Enter a date after 2005-01-01:</label>
+<input type="date" id="datemin" name="datemin" min="2005-01-01">
+</p>
+<p>
+<label for="currenttime">Current (date and time):</label>
+<input type="datetime-local" id="currenttime" name="currenttime">
+</p>
+<p>
+<label for="month">Joining (month and year):</label>
+<input type="month" id="month" name="month">
+</p>
+<p>
+<label for="week">Select a week:</label>
+<input type="week" id="week" name="week">
+</p>
+<p>
+<label for="clock">Select a time:</label>
+<input type="time" id="clock" name="clock">
+</p>
+<p>
+<label for="expi">Experience:</label>
+<input type="number" id="expi" name="expi" min="0" max="30">
+</p>
+<p>
+<label for="mark">Mark (between 0 and 100):</label>
+<input type="range" id="mark" name="mark" min="0" max="100">
+</p>
+<p>
+<label for="gsearch">Search Google:</label>
+<input type="search" id="gsearch" name="gsearch">
+</p>
+<p>
+<label for="phone">Enter your phone number:</label>
+<input type="tel" id="phone" name="phone" pattern="[0-9]{4}-[0-9]{3}-[0-9]{4}">
+<h6>Format: 1234-567-8910</h6>
+</p>
+<p>
+<label for="resume">Upload your Resume:</label>
+<input type="file" id="resume" name="resume">
+</p>
+<p>
+<label for="homepage">Add your homepage:</label>
+<input type="url" id="homepage" name="homepage">
+</p>
+<input type="submit">
+<input type="reset">
+</form>
+</body>
+</html>
